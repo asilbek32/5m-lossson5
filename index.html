@@ -9,24 +9,33 @@
         integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
     <title>Uzum market</title>
+
+    <style>
+        main {
+            overflow-x: auto;
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+        }
+    </style>
 </head>
 
 <body>
     <div class="container max-w-[1519px] mx-auto">
-        <header class="bg-[#F2F4F7] px-[139px] flex justify-between items-center h-[32px] mb-[17px]">
-            <div class="flex gap-x-[24px]">
+        <header class="bg-[#F2F4F7] md:px-[40px] lg:px-[70px] xl:px-[139px] flex justify-between items-center h-[32px] mb-[17px] px-[7px]">
+            <div class="flex gap-x-[24px] ">
                 <div class="flex gap-x-[4px]">
                     <img src="./assets/Vector.svg" alt="">
-                    <p class="text-sm text-[#1F2026] font-normal">Shahar:</p>
-                    <p class="text-sm text-[#1F2026] font-medium border-b-1 border-b-solid border-b-[#1F2026]">Toshkent
+                    <p class="text-sm text-[#1F2026] font-medium">Toshkent
                     </p>
+                    <img src="./assets/arrowdawn.svg" alt="">
                 </div>
-                <p class="text-sm text-[#1F2026] font-medium">Topshirish punktlari</p>
+                <p class="text-sm text-[#1F2026] font-medium hidden lg:block">Topshirish punktlari</p>
             </div>
-            <div>
+            <p class="text-sm text-[#656773] lg:hidden"> yetkazib beriladigan shahar </p>
+            <div class="hidden lg:block">
                 <p class="text-sm text-[#8B8E99] font-normal">Buyurtmangizni 1 kunda bepul yetkazib beramiz!</p>
             </div>
-            <div class="flex gap-x-[16px]">
+            <div class="lg:flex gap-x-[16px] hidden">
                 <p class="text-sm text-[#595B66] font-medium">Savol-javoblar</p>
                 <p class="text-sm text-[#595B66] font-medium">Buyurtmalarim</p>
                 <div class="flex items-center gap-x-[5px]">
@@ -35,14 +44,25 @@
                 </div>
             </div>
         </header>
-        <nav class="px-[139px]">
-            <div class="flex justify-between items-center mb-[10px]">
+        <nav class="px-[7px] md:px-[40px] lg:px-[70px] xl:px-[139px]">
+            <div class="flex items-center justify-center gap-x-[16px] mb-[20px] lg:hidden">
+                <div class="flex justify-between w-full h-[32px] bg-[#DEE0E5] px-[10px] gap-x-[10px] rounded-sm lg:hidden">
+                    <button class="flex items-center justify-center">
+                        <img src="./assets/search.svg" alt="">
+                    </button>
+                    <input type="text" placeholder="Mahsulotlar va turkumlar izlash" 
+                           class="outline-none w-full bg-transparent">
+                </div>
+                <img src="./assets/like.png" alt="">
+            </div>
+            
+            <div class="lg:flex justify-between items-center mb-[10px] hidden">
                 <img src="./assets/div.middle-header-main-logo.svg" alt="">
                 <button
                     class="flex justify-center items-center gap-x-[8px] w-[120px] h-[40px] rounded-sm bg-[#F0F0FF] text-[#7000FF]"><img
                         src="./assets/div.catalog-icon.svg" alt="">Katalog</button>
                 <div
-                    class="flex items-center justify-between w-[527px] h-[40px] border-1 border-solid border-[#36364033] p-h-[10px] rounded-sm">
+                    class="flex items-center justify-between w-[40%] h-[40px] border-1 border-solid border-[#36364033] p-h-[10px] rounded-sm">
                     <input type="text" placeholder="Mahsulotlar va turkumlar izlash" class="outline-none pl-[16px] ">
                     <button class="bg-[#F2F4F7] h-full w-[79px] flex items-center justify-center"> <img
                             src="./assets/search.svg" alt=""></button>
@@ -62,25 +82,47 @@
                     </div>
                 </div>
             </div>
-            <div class="flex justify-between items-center ">
-                    <img src="./assets/Item_margin.png" alt="">
-                    <p class="text-sm text-[#595B66] font-normal cursor-pointer">Elektronika</p>
-                    <p class="text-sm text-[#595B66] font-normal cursor-pointer">Maishiy texnika</p>
-                    <p class="text-sm text-[#595B66] font-normal cursor-pointer">Kiyim</p>
-                    <p class="text-sm text-[#595B66] font-normal cursor-pointer">Poyabzallar</p>
-                    <p class="text-sm text-[#595B66] font-normal cursor-pointer">Aksessuarlar</p>
-                    <p class="text-sm text-[#595B66] font-normal cursor-pointer">Goʻzallik va parvarish</p>
-                    <p class="text-sm text-[#595B66] font-normal cursor-pointer">Salomatlik</p>
-                    <p class="text-sm text-[#595B66] font-normal cursor-pointer">Uy-roʻzgʻor buyumlari</p>
-                    <p class="text-sm text-[#595B66] font-normal cursor-pointer">Qurilish va taʼmirlash</p>
+            <div class="lg:flex justify-between items-center hidden mb-[30px]">
+                <img src="./assets/Item_margin.png" alt="">
+                <p class="text-sm text-[#595B66] font-normal cursor-pointer">Elektronika</p>
+                <p class="text-sm text-[#595B66] font-normal cursor-pointer">Maishiy texnika</p>
+                <p class="text-sm text-[#595B66] font-normal cursor-pointer">Kiyim</p>
+                <p class="text-sm text-[#595B66] font-normal cursor-pointer">Poyabzallar</p>
+                <p class="text-sm text-[#595B66] font-normal cursor-pointer">Aksessuarlar</p>
+                <p class="text-sm text-[#595B66] font-normal cursor-pointer">Goʻzallik va parvarish</p>
+                <p class="text-sm text-[#595B66] font-normal cursor-pointer">Salomatlik</p>
+                <p class="text-sm text-[#595B66] font-normal cursor-pointer">Uy-roʻzgʻor buyumlari</p>
+                <p class="text-sm text-[#595B66] font-normal cursor-pointer">Qurilish va taʼmirlash</p>
                 <div class="flex gap-x-[5px]">
                     <p>Yana</p>
                     <img src="./assets/arrowdawn.svg" alt="">
                 </div>
             </div>
         </nav>
+        <main class="flex overflow-x: auto px-[7px] gap-x-[7px] md:px-[40px] lg:mx-[70px] xl:mx-[139px] mb-[20px]">
+            <img src="./assets/Genau.jpg" alt="" class="w-[100%] rounded-xl">
+            <img src="./assets/mark.jpg" alt="" class="w-[100%] rounded-xl">
+            <img src="./assets/Genau.jpg" alt="" class="w-[100%] rounded-xl">
+            <img src="./assets/mark.jpg" alt="" class="w-[100%] rounded-xl">
+        </main>
+
+        <section class="px-[7px] md:px-[40px] lg:px-[70px] xl:px-[139px]">
+            <div id="cards" class="grid items-center grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-x-[10px]">
+                <!-- <div class="relative p-[4px] cursor-pointer">
+                    <img src="./assets/mark.jpg" alt="" class="mb-[10px] rounded-xl">
+                    <p class="text-[12px] text-[#7E818C]">1 399 000</p>
+                    <span class="text-[11px] bg-[#FFFF00] ph-[1px] px-[4px] text-[#1F1F26] rounded-sm">99 095 so'm/oyiga</span>
+                    <p class="text-[12px] text-[#1F2026]">Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops</p>
+                    <p class="text-sm text-[#7E818C] mb-[6px]">4.6(14 sharhlar)</p>
+                    <span class="absolute top-[5px] lg:top-[10px] right-[5px] lg:right-[10px] w-[24px] h-[24px] rounded-[50%] bg-white flex justify-center items-center"><img src="./assets/like.png" alt=""></span>
+                    <button class="bg-[#7000FF] h-[32px] w-full text-white text-[14px] rounded-xl cursor-pointer">Savatga</button>
+                </div> -->
+
+            </div>
+        </section>
 
     </div>
+
 
     <script src="./app.js"></script>
 </body>
